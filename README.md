@@ -1,5 +1,5 @@
 ## Hi there 👋
-## Welcome to Ernie's repository for GNU/Linux development! My first project will be to create an app that displays a graphical windo with a title and message obtained from the command line to be used with external scheduliing software such as cron, at, or systemd timers.
+## Welcome to Ernie's repository for GNU/Linux development! My first project will be to create a cross-platform app that displays a graphical window with a title and message obtained from the command line to be used with external scheduliing software such as cron, at, or systemd timers.
 
 <!--
 **wilcox-e/wilcox-e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
